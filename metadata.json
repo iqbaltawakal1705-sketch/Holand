@@ -1,0 +1,12 @@
+{
+  "name": "Remix2: AUTOMATIC OPTICAL INSPECTION",
+  "description": "Professional Automated Optical Inspection system for PCB defect detection with AI and real-time comparison.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "computer-vision",
+    "real-time-processing",
+    "data-analytics"
+  ]
+}
